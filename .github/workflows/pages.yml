@@ -53,6 +53,7 @@ jobs:
         run: |
           npm ci --no-audit --no-fund
           npm run demo:build
+          cp docs/video/apresentacao.mp4 demo/dist/apresentacao.mp4
 
       - name: Configurar o Pages
         uses: actions/configure-pages@v5
