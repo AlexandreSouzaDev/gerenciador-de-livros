@@ -50,7 +50,7 @@ USER www-data
 ENTRYPOINT ["entrypoint"]
 CMD ["php-fpm"]
 
-FROM nginx:1.27-alpine AS web
+FROM nginx:1.31-alpine AS web
 
 COPY docker/nginx/default.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /var/www/html/public /var/www/html/public
