@@ -6,7 +6,7 @@
 #   app   → só o necessário para rodar, como usuário sem privilégios
 #   web   → Nginx servindo /public e repassando o PHP para o app
 
-FROM php:8.4-fpm-bookworm AS base
+FROM php:8.6-fpm-bookworm AS base
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libicu-dev libzip-dev libpng-dev libjpeg62-turbo-dev libwebp-dev libfreetype6-dev unzip \
