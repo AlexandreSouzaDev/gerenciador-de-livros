@@ -56,7 +56,7 @@ jobs:
           cp docs/video/apresentacao.mp4 demo/dist/apresentacao.mp4
 
       - name: Configurar o Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Enviar o site
         uses: actions/upload-pages-artifact@v4
