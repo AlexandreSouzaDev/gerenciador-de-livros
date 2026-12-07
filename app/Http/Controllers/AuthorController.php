@@ -2,128 +2,98 @@
 
 namespace App\Http\Controllers;
 
+use App\Actions\Authors\CreateAuthor;
+use App\Actions\Authors\DeleteAuthor;
+use App\Actions\Authors\UpdateAuthor;
+use App\Http\Requests\Authors\StoreAuthorRequest;
+use App\Http\Requests\Authors\UpdateAuthorRequest;
+use App\Http\Resources\AuthorResource;
+use App\Http\Resources\BookResource;
+use App\Http\Resources\Paginated;
 use App\Models\Author;
+use App\Models\User;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
-use App\Http\Services\BrasilAPIService;
+use Illuminate\Support\Facades\Gate;
+use Inertia\Inertia;
+use Inertia\Response;
 
 class AuthorController extends Controller
 {
-    private $brasilAPIService;
-    
-    public function __construct(BrasilAPIService $brasilAPIService)
+    public function index(): Response
     {
-        $this->brasilAPIService = $brasilAPIService;
-    }
+        $authors = Author::query()
+            ->withCount('books')
+            ->orderBy('name')
+            ->paginate(24);
 
-    public function index()
-    {
-        $authors = Author::paginate(10);
-        return view('authors.index', ['authors' => $authors]);
-    }
-
-    public function create()
-    {
-        return view('authors.create');
-    }
-    public function store(Request $request)
-    {
-        $validated = $request->validate([
-        'name' => 'required|string|max:255',
-        'street_address' => 'nullable|string|max:255',
-        'city' => 'nullable|string|max:255',
-        'state' => 'nullable|string|max:255',
-        'country' => 'nullable|string|max:255',
-        'cep' => 'nullable|string|max:9',
-        'picture' => 'nullable|image|mimes:jpeg,png,jpg|max:2048',
-    ]);
-
-    $author = new Author($validated);
-
-    // Manipula a imagem do autor, se existir
-    if ($request->hasFile('picture')) {
-        $picturePath = $request->file('picture')->store('authors', 's3', [
-            'visibility' => 'public',
+        return Inertia::render('authors/index', [
+            'authors' => Paginated::from($authors, AuthorResource::class),
         ]);
-
-        if ($picturePath) {
-            $author->picture_url = env('AWS_URL') . '/' . $picturePath;  // Constrói a URL completa do S3
-        } else {
-            return back()->withErrors('Erro ao salvar a imagem no S3.');
-        }
     }
 
-    $author->save();
-
-    return redirect()->route('authors.index')->with('success', 'Autor adicionado com sucesso!');
-}
-
-
-    public function show($id)
+    public function show(Author $author): Response
     {
-        $author = Author::find($id);
+        $author->loadCount('books');
 
-        if (!$author) {
-            return redirect()->route('authors.index')->with('error', 'Autor não encontrado');
-        }
-
-        return view('authors.show', ['author' => $author]);
-    }
-
-    public function edit($id)
-    {
-        $author = Author::find($id);
-
-        if (!$author) {
-            return redirect()->route('authors.index')->with('error', 'Autor não encontrado');
-        }
-
-        return view('authors.edit', ['author' => $author]);
-    }
-
-    public function update(Request $request, $id)
-    {
-        $author = Author::find($id);
-
-        if (!$author) {
-            return redirect()->route('authors.index')->with('error', 'Autor não encontrado');
-        }
-
-        $validated = $request->validate([
-            'name' => 'required|string|max:255',
-            'street_address' => 'nullable|string|max:255',
-            'city' => 'nullable|string|max:255',
-            'state' => 'nullable|string|max:255',
-            'country' => 'nullable|string|max:255',
-            'cep' => 'nullable|string|max:9',
-            'picture' => 'nullable|image|mimes:jpeg,png,jpg|max:2048',
+        return Inertia::render('authors/show', [
+            'author' => (new AuthorResource($author))->resolve(),
+            'books' => BookResource::collection(
+                $author->books()->with(['author', 'category'])->latest()->limit(48)->get(),
+            )->resolve(),
         ]);
-
-        if ($request->hasFile('picture')) {
-            if ($author->picture_url) {
-                \Storage::delete($author->picture_url);
-            }
-
-            $picturePath = $request->file('picture')->store('authors');
-            $validated['picture_url'] = $picturePath;
-        }
-
-        $author->update($validated);
-        return redirect()->route('authors.index')->with('success', 'Autor atualizado com sucesso');
     }
 
-    public function destroy($id)
+    public function create(): Response
     {
-        $author = Author::find($id);
+        Gate::authorize('create', Author::class);
 
-        if (!$author) {
-            return redirect()->route('authors.index')->with('error', 'Autor não encontrado');
-        }
-        
-        if ($author->picture_url) {
-            \Storage::delete($author->picture_url);
-        }
+        return Inertia::render('authors/form', ['author' => null]);
+    }
 
-        $author->delete();
-        return redirect()->route('authors.index')->with('success', 'Autor excluído com sucesso');
+    public function store(StoreAuthorRequest $request, CreateAuthor $createAuthor): RedirectResponse
+    {
+        /** @var User $user */
+        $user = $request->user();
+
+        $author = $createAuthor->handle($user, $request->authorData(), $request->file('photo'));
+
+        Inertia::flash('toast', ['type' => 'success', 'message' => 'Autor cadastrado.']);
+
+        return to_route('authors.show', $author);
+    }
+
+    public function edit(Request $request, Author $author): Response
+    {
+        Gate::authorize('update', $author);
+
+        return Inertia::render('authors/form', [
+            'author' => (new AuthorResource($author))->resolve($request),
+        ]);
+    }
+
+    public function update(UpdateAuthorRequest $request, Author $author, UpdateAuthor $updateAuthor): RedirectResponse
+    {
+        $updateAuthor->handle(
+            $author,
+            $request->authorData(),
+            $request->file('photo'),
+            $request->boolean('remove_photo'),
+        );
+
+        Inertia::flash('toast', ['type' => 'success', 'message' => 'Autor atualizado.']);
+
+        return to_route('authors.show', $author);
+    }
+
+    public function destroy(Author $author, DeleteAuthor $deleteAuthor): RedirectResponse
+    {
+        Gate::authorize('delete', $author);
+
+        $deleteAuthor->handle($author);
+
+        Inertia::flash('toast', ['type' => 'success', 'message' => 'Autor excluído.']);
+
+        return to_route('dashboard');
     }
 }

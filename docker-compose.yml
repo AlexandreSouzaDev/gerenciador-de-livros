@@ -1,52 +1,84 @@
-version: '3'
+# Ambiente parecido com produção: PHP-FPM + Nginx + MySQL 8.4.
+#   cp .env.example .env   (e troque as senhas DB_PASSWORD / DB_ROOT_PASSWORD)
+#   docker compose up -d --build
+#   http://localhost:8080
+# O banco não é exposto para fora da rede do Docker.
+
+x-app-env: &app-env
+    APP_ENV: ${APP_ENV:-production}
+    APP_DEBUG: ${APP_DEBUG:-false}
+    APP_KEY: '${APP_KEY:?Gere a chave com php artisan key:generate --show}'
+    APP_URL: ${APP_URL:-http://localhost:8080}
+    DB_CONNECTION: mysql
+    DB_HOST: db
+    DB_PORT: 3306
+    DB_DATABASE: ${DB_DATABASE:-gerenciador_de_livros}
+    DB_USERNAME: ${DB_USERNAME:-gerenciador}
+    DB_PASSWORD: '${DB_PASSWORD:?Defina DB_PASSWORD no .env}'
+    SESSION_DRIVER: database
+    CACHE_STORE: database
+    QUEUE_CONNECTION: database
+    MEDIA_DRIVER: ${MEDIA_DRIVER:-local}
+    GOOGLE_BOOKS_API_KEY: ${GOOGLE_BOOKS_API_KEY:-}
+    AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+    AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+    AWS_DEFAULT_REGION: ${AWS_DEFAULT_REGION:-us-east-1}
+    AWS_BUCKET: ${AWS_BUCKET:-}
+    AWS_URL: ${AWS_URL:-}
+    LOG_CHANNEL: stderr
+    TRUSTED_PROXIES: ${TRUSTED_PROXIES:-}
+    SEED_DEMO: ${SEED_DEMO:-false}
+
 services:
-  app:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    image: habib/php
-    container_name: app
-    environment:
-      SERVICE_NAME: app
-      SERVICE_TAGS: dev
-    working_dir: /var/www
-    volumes:
-      - ./:/var/www
-      - ./php/local.ini:/usr/local/etc/php/conf.d/local.ini
-    networks:
-      - app-network
+    app:
+        build:
+            context: .
+            target: app
+        environment: *app-env
+        depends_on:
+            db:
+                condition: service_healthy
+        volumes:
+            - storage:/var/www/html/storage/app
+        restart: unless-stopped
 
-  webserver:
-    image: nginx:alpine
-    container_name: webserver
-    ports:
-      - "9000:80"
-      - "443:443"
-    volumes:
-      - ./:/var/www
-      - ./nginx/:/etc/nginx/conf.d/
-    networks:
-      - app-network
+    web:
+        build:
+            context: .
+            target: web
+        ports:
+            - '${APP_PORT:-8080}:80'
+        depends_on:
+            - app
+        volumes:
+            - type: volume
+              source: storage
+              target: /var/www/html/public/storage
+              volume:
+                  subpath: public
+              read_only: true
+        restart: unless-stopped
 
-  db:
-    image: mysql:5.7.22
-    container_name: db
-    ports:
-      - "3306:3306"
-    environment:
-      MYSQL_DATABASE: alexandre
-      MYSQL_ROOT_PASSWORD: 123
-      SERVICE_TAGS: dev
-      SERVICE_NAME: mysql
-    volumes:
-      - dbdata:/var/lib/mysql/
-      - ./mysql/my.cnf:/etc/mysql/my.cnf
-    networks:
-      - app-network
+    db:
+        image: mysql:8.4
+        environment:
+            MYSQL_DATABASE: ${DB_DATABASE:-gerenciador_de_livros}
+            MYSQL_USER: ${DB_USERNAME:-gerenciador}
+            MYSQL_PASSWORD: '${DB_PASSWORD:?Defina DB_PASSWORD no .env}'
+            MYSQL_ROOT_PASSWORD: '${DB_ROOT_PASSWORD:?Defina DB_ROOT_PASSWORD no .env}'
+        volumes:
+            - mysql:/var/lib/mysql
+        healthcheck:
+            test:
+                [
+                    'CMD-SHELL',
+                    'mysqladmin ping -h 127.0.0.1 -u$$MYSQL_USER -p$$MYSQL_PASSWORD --silent',
+                ]
+            interval: 5s
+            timeout: 5s
+            retries: 20
+        restart: unless-stopped
 
-networks:
-  app-network:
-    driver: bridge
 volumes:
-  dbdata:
-    driver: local
+    storage:
+    mysql:

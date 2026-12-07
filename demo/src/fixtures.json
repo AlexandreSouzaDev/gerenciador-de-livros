@@ -1,0 +1,1725 @@
+{
+    "books": [
+        {
+            "id": 40,
+            "title": "Vinte Poemas e um Mergulho",
+            "author": {
+                "id": 13,
+                "name": "Celina Moura Leal"
+            },
+            "category": {
+                "name": "Poesia",
+                "slug": "poesia",
+                "group": "literatura",
+                "color": "coral",
+                "id": 10,
+                "books_count": 2
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2023,
+            "pages": 84,
+            "isbn": "9786599900040",
+            "isbn_formatted": "978-6599900040",
+            "synopsis": "Em “Vinte Poemas e um Mergulho”, Celina Moura Leal conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/40/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-04T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 39,
+            "title": "Crônicas do Ônibus 507",
+            "author": {
+                "id": 15,
+                "name": "Yara Bittencourt"
+            },
+            "category": {
+                "name": "Contos, Crônicas e Ensaios",
+                "slug": "contos-cronicas-e-ensaios",
+                "group": "literatura",
+                "color": "sun",
+                "id": 6,
+                "books_count": 2
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2017,
+            "pages": 156,
+            "isbn": "9786599900039",
+            "isbn_formatted": "978-6599900039",
+            "synopsis": "Em “Crônicas do Ônibus 507”, Yara Bittencourt conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-03T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 38,
+            "title": "O Remédio e a Dose",
+            "author": {
+                "id": 14,
+                "name": "Anselmo Viana"
+            },
+            "category": {
+                "name": "Saúde e Medicina",
+                "slug": "saude-e-medicina",
+                "group": "tecnicos",
+                "color": "sun",
+                "id": 24,
+                "books_count": 1
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2024,
+            "pages": 286,
+            "isbn": "9786599900038",
+            "isbn_formatted": "978-6599900038",
+            "synopsis": "Em “O Remédio e a Dose”, Anselmo Viana conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-02T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 37,
+            "title": "Lições de Geometria para Crianças",
+            "author": {
+                "id": 13,
+                "name": "Celina Moura Leal"
+            },
+            "category": {
+                "name": "Didáticos",
+                "slug": "didaticos",
+                "group": "tecnicos",
+                "color": "mint",
+                "id": 16,
+                "books_count": 1
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2018,
+            "pages": 112,
+            "isbn": "9786599900037",
+            "isbn_formatted": "978-6599900037",
+            "synopsis": "Em “Lições de Geometria para Crianças”, Celina Moura Leal conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/37/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-01T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 36,
+            "title": "Cem Dias para a Prova",
+            "author": {
+                "id": 15,
+                "name": "Yara Bittencourt"
+            },
+            "category": {
+                "name": "Concursos",
+                "slug": "concursos",
+                "group": "tecnicos",
+                "color": "grape",
+                "id": 17,
+                "books_count": 1
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2025,
+            "pages": 420,
+            "isbn": "9786599900036",
+            "isbn_formatted": "978-6599900036",
+            "synopsis": "Em “Cem Dias para a Prova”, Yara Bittencourt conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-06T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 35,
+            "title": "Física na Cozinha",
+            "author": {
+                "id": 14,
+                "name": "Anselmo Viana"
+            },
+            "category": {
+                "name": "Ciências",
+                "slug": "ciencias",
+                "group": "tecnicos",
+                "color": "mint",
+                "id": 23,
+                "books_count": 2
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2021,
+            "pages": 196,
+            "isbn": "9786599900035",
+            "isbn_formatted": "978-6599900035",
+            "synopsis": "Em “Física na Cozinha”, Anselmo Viana conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-05T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 34,
+            "title": "Atlas dos Rios Esquecidos",
+            "author": {
+                "id": 13,
+                "name": "Celina Moura Leal"
+            },
+            "category": {
+                "name": "História",
+                "slug": "historia",
+                "group": "tecnicos",
+                "color": "sun",
+                "id": 19,
+                "books_count": 2
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2022,
+            "pages": 340,
+            "isbn": "9786599900034",
+            "isbn_formatted": "978-6599900034",
+            "synopsis": "Em “Atlas dos Rios Esquecidos”, Celina Moura Leal conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/34/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-04T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 33,
+            "title": "A Fé das Pequenas Coisas",
+            "author": {
+                "id": 15,
+                "name": "Yara Bittencourt"
+            },
+            "category": {
+                "name": "Religião e Espiritualidade",
+                "slug": "religiao-e-espiritualidade",
+                "group": "outros",
+                "color": "grape",
+                "id": 27,
+                "books_count": 1
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2019,
+            "pages": 184,
+            "isbn": "9786599900033",
+            "isbn_formatted": "978-6599900033",
+            "synopsis": "Em “A Fé das Pequenas Coisas”, Yara Bittencourt conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-03T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 32,
+            "title": "Ninguém Volta do Mangue",
+            "author": {
+                "id": 14,
+                "name": "Anselmo Viana"
+            },
+            "category": {
+                "name": "Suspense e Terror",
+                "slug": "suspense-e-terror",
+                "group": "literatura",
+                "color": "grape",
+                "id": 11,
+                "books_count": 2
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2023,
+            "pages": 258,
+            "isbn": "9786599900032",
+            "isbn_formatted": "978-6599900032",
+            "synopsis": "Em “Ninguém Volta do Mangue”, Anselmo Viana conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-02T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 31,
+            "title": "Marés de Setembro",
+            "author": {
+                "id": 13,
+                "name": "Celina Moura Leal"
+            },
+            "category": {
+                "name": "Romance",
+                "slug": "romance",
+                "group": "literatura",
+                "color": "coral",
+                "id": 1,
+                "books_count": 4
+            },
+            "publisher": "Selo Maré",
+            "publication_year": 2020,
+            "pages": 246,
+            "isbn": "9786599900031",
+            "isbn_formatted": "978-6599900031",
+            "synopsis": "Em “Marés de Setembro”, Celina Moura Leal conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/31/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-01T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 30,
+            "title": "O Céu Pertence às Pipas",
+            "author": {
+                "id": 12,
+                "name": "Raul Quintanilha"
+            },
+            "category": {
+                "name": "Infantojuvenil",
+                "slug": "infantojuvenil",
+                "group": "literatura",
+                "color": "sun",
+                "id": 7,
+                "books_count": 2
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2024,
+            "pages": 88,
+            "isbn": "9786599900030",
+            "isbn_formatted": "978-6599900030",
+            "synopsis": "Em “O Céu Pertence às Pipas”, Raul Quintanilha conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-06T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 29,
+            "title": "Canções do Porto",
+            "author": {
+                "id": 11,
+                "name": "Débora Nascente"
+            },
+            "category": {
+                "name": "Artes, Cinema e Música",
+                "slug": "artes-cinema-e-musica",
+                "group": "tecnicos",
+                "color": "coral",
+                "id": 12,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2021,
+            "pages": 224,
+            "isbn": "9786599900029",
+            "isbn_formatted": "978-6599900029",
+            "synopsis": "Em “Canções do Porto”, Débora Nascente conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-05T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 28,
+            "title": "Bola de Meia",
+            "author": {
+                "id": 10,
+                "name": "Joaquim Feital"
+            },
+            "category": {
+                "name": "Esportes e Jogos",
+                "slug": "esportes-e-jogos",
+                "group": "outros",
+                "color": "mint",
+                "id": 26,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2018,
+            "pages": 168,
+            "isbn": "9786599900028",
+            "isbn_formatted": "978-6599900028",
+            "synopsis": "Em “Bola de Meia”, Joaquim Feital conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/28/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-04T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 27,
+            "title": "Sobre Cidades e Formigas",
+            "author": {
+                "id": 9,
+                "name": "Rosa Itaperuna"
+            },
+            "category": {
+                "name": "Política, Filosofia e Ciências Sociais",
+                "slug": "politica-filosofia-e-ciencias-sociais",
+                "group": "tecnicos",
+                "color": "sun",
+                "id": 15,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2016,
+            "pages": 272,
+            "isbn": "9786599900027",
+            "isbn_formatted": "978-6599900027",
+            "synopsis": "Em “Sobre Cidades e Formigas”, Rosa Itaperuna conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-03T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 26,
+            "title": "Direito para Todo Dia",
+            "author": {
+                "id": 8,
+                "name": "Caetano Brum"
+            },
+            "category": {
+                "name": "Direito",
+                "slug": "direito",
+                "group": "tecnicos",
+                "color": "grape",
+                "id": 14,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2025,
+            "pages": 330,
+            "isbn": "9786599900026",
+            "isbn_formatted": "978-6599900026",
+            "synopsis": "Em “Direito para Todo Dia”, Caetano Brum conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-02T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 25,
+            "title": "Respirar Devagar",
+            "author": {
+                "id": 12,
+                "name": "Raul Quintanilha"
+            },
+            "category": {
+                "name": "Autoajuda",
+                "slug": "autoajuda",
+                "group": "outros",
+                "color": "sun",
+                "id": 25,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2020,
+            "pages": 150,
+            "isbn": "9786599900025",
+            "isbn_formatted": "978-6599900025",
+            "synopsis": "Em “Respirar Devagar”, Raul Quintanilha conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/25/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-01T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 24,
+            "title": "A Biblioteca Invisível",
+            "author": {
+                "id": 11,
+                "name": "Débora Nascente"
+            },
+            "category": {
+                "name": "Ficção Fantástica",
+                "slug": "ficcao-fantastica",
+                "group": "literatura",
+                "color": "grape",
+                "id": 4,
+                "books_count": 2
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2022,
+            "pages": 388,
+            "isbn": "9786599900024",
+            "isbn_formatted": "978-6599900024",
+            "synopsis": "Em “A Biblioteca Invisível”, Débora Nascente conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-06T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 23,
+            "title": "Pés na Estrada, Cabeça nas Nuvens",
+            "author": {
+                "id": 10,
+                "name": "Joaquim Feital"
+            },
+            "category": {
+                "name": "Turismo e Viagem",
+                "slug": "turismo-e-viagem",
+                "group": "outros",
+                "color": "coral",
+                "id": 28,
+                "books_count": 2
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2019,
+            "pages": 204,
+            "isbn": "9786599900023",
+            "isbn_formatted": "978-6599900023",
+            "synopsis": "Em “Pés na Estrada, Cabeça nas Nuvens”, Joaquim Feital conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-05T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 22,
+            "title": "Cartografia do Cansaço",
+            "author": {
+                "id": 9,
+                "name": "Rosa Itaperuna"
+            },
+            "category": {
+                "name": "Psicologia",
+                "slug": "psicologia",
+                "group": "tecnicos",
+                "color": "coral",
+                "id": 22,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2023,
+            "pages": 232,
+            "isbn": "9786599900022",
+            "isbn_formatted": "978-6599900022",
+            "synopsis": "Em “Cartografia do Cansaço”, Rosa Itaperuna conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/22/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-04T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 21,
+            "title": "O Detetive de Pijama",
+            "author": {
+                "id": 8,
+                "name": "Caetano Brum"
+            },
+            "category": {
+                "name": "Policial e Mistério",
+                "slug": "policial-e-misterio",
+                "group": "literatura",
+                "color": "grape",
+                "id": 8,
+                "books_count": 2
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2021,
+            "pages": 214,
+            "isbn": "9786599900021",
+            "isbn_formatted": "978-6599900021",
+            "synopsis": "Em “O Detetive de Pijama”, Caetano Brum conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-03T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 20,
+            "title": "Gramática da Saudade",
+            "author": {
+                "id": 12,
+                "name": "Raul Quintanilha"
+            },
+            "category": {
+                "name": "Linguística e Idiomas",
+                "slug": "linguistica-e-idiomas",
+                "group": "tecnicos",
+                "color": "grape",
+                "id": 21,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2017,
+            "pages": 260,
+            "isbn": "9786599900020",
+            "isbn_formatted": "978-6599900020",
+            "synopsis": "Em “Gramática da Saudade”, Raul Quintanilha conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-02T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 19,
+            "title": "A Mulher que Colecionava Ventos",
+            "author": {
+                "id": 11,
+                "name": "Débora Nascente"
+            },
+            "category": {
+                "name": "Romance",
+                "slug": "romance",
+                "group": "literatura",
+                "color": "coral",
+                "id": 1,
+                "books_count": 4
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2018,
+            "pages": 302,
+            "isbn": "9786599900019",
+            "isbn_formatted": "978-6599900019",
+            "synopsis": "Em “A Mulher que Colecionava Ventos”, Débora Nascente conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/19/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-01T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 18,
+            "title": "Contabilidade para Quem Odeia Números",
+            "author": {
+                "id": 10,
+                "name": "Joaquim Feital"
+            },
+            "category": {
+                "name": "Administração e Negócios",
+                "slug": "administracao-e-negocios",
+                "group": "tecnicos",
+                "color": "mint",
+                "id": 13,
+                "books_count": 1
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2024,
+            "pages": 220,
+            "isbn": "9786599900018",
+            "isbn_formatted": "978-6599900018",
+            "synopsis": "Em “Contabilidade para Quem Odeia Números”, Joaquim Feital conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-06T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 17,
+            "title": "Hortas na Varanda",
+            "author": {
+                "id": 9,
+                "name": "Rosa Itaperuna"
+            },
+            "category": {
+                "name": "Ciências",
+                "slug": "ciencias",
+                "group": "tecnicos",
+                "color": "mint",
+                "id": 23,
+                "books_count": 2
+            },
+            "publisher": "Casa Lume",
+            "publication_year": 2020,
+            "pages": 176,
+            "isbn": "9786599900017",
+            "isbn_formatted": "978-6599900017",
+            "synopsis": "Em “Hortas na Varanda”, Rosa Itaperuna conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-05T10:00:00-03:00",
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 16,
+            "title": "Noite no Farol",
+            "author": {
+                "id": 2,
+                "name": "Benedito Sales"
+            },
+            "category": {
+                "name": "Suspense e Terror",
+                "slug": "suspense-e-terror",
+                "group": "literatura",
+                "color": "grape",
+                "id": 11,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2023,
+            "pages": 238,
+            "isbn": "9786599900016",
+            "isbn_formatted": "978-6599900016",
+            "synopsis": "Em “Noite no Farol”, Benedito Sales conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/16/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-04T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 15,
+            "title": "Rir é Coisa Séria",
+            "author": {
+                "id": 1,
+                "name": "Iara Montenegro"
+            },
+            "category": {
+                "name": "Humor",
+                "slug": "humor",
+                "group": "literatura",
+                "color": "coral",
+                "id": 9,
+                "books_count": 1
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2022,
+            "pages": 142,
+            "isbn": "9786599900015",
+            "isbn_formatted": "978-6599900015",
+            "synopsis": "Em “Rir é Coisa Séria”, Iara Montenegro conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-03T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 14,
+            "title": "O Som das Panelas de Barro",
+            "author": {
+                "id": 7,
+                "name": "Helena Dantas Vieira"
+            },
+            "category": {
+                "name": "História",
+                "slug": "historia",
+                "group": "tecnicos",
+                "color": "sun",
+                "id": 19,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2019,
+            "pages": 290,
+            "isbn": "9786599900014",
+            "isbn_formatted": "978-6599900014",
+            "synopsis": "Em “O Som das Panelas de Barro”, Helena Dantas Vieira conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-02T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 13,
+            "title": "Diário de uma Ilha",
+            "author": {
+                "id": 6,
+                "name": "Otávio Rangel"
+            },
+            "category": {
+                "name": "Biografias e Memórias",
+                "slug": "biografias-e-memorias",
+                "group": "literatura",
+                "color": "sun",
+                "id": 2,
+                "books_count": 1
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2015,
+            "pages": 198,
+            "isbn": "9786599900013",
+            "isbn_formatted": "978-6599900013",
+            "synopsis": "Em “Diário de uma Ilha”, Otávio Rangel conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/13/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-01T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 12,
+            "title": "Sete Luas sobre Vitória",
+            "author": {
+                "id": 5,
+                "name": "Marina Castellani"
+            },
+            "category": {
+                "name": "Ficção Científica",
+                "slug": "ficcao-cientifica",
+                "group": "literatura",
+                "color": "mint",
+                "id": 5,
+                "books_count": 1
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2024,
+            "pages": 366,
+            "isbn": "9786599900012",
+            "isbn_formatted": "978-6599900012",
+            "synopsis": "Em “Sete Luas sobre Vitória”, Marina Castellani conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-06T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 11,
+            "title": "Moqueca, Pirão e Memória",
+            "author": {
+                "id": 4,
+                "name": "Tomé Bezerra"
+            },
+            "category": {
+                "name": "Gastronomia",
+                "slug": "gastronomia",
+                "group": "tecnicos",
+                "color": "coral",
+                "id": 20,
+                "books_count": 1
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2021,
+            "pages": 210,
+            "isbn": "9786599900011",
+            "isbn_formatted": "978-6599900011",
+            "synopsis": "Em “Moqueca, Pirão e Memória”, Tomé Bezerra conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-05T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 10,
+            "title": "A Última Estação de Trem",
+            "author": {
+                "id": 3,
+                "name": "Lúcia Araújo Prates"
+            },
+            "category": {
+                "name": "Romance",
+                "slug": "romance",
+                "group": "literatura",
+                "color": "coral",
+                "id": 1,
+                "books_count": 4
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2016,
+            "pages": 254,
+            "isbn": "9786599900010",
+            "isbn_formatted": "978-6599900010",
+            "synopsis": "Em “A Última Estação de Trem”, Lúcia Araújo Prates conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/10/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-04T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 9,
+            "title": "Programando Sem Medo",
+            "author": {
+                "id": 2,
+                "name": "Benedito Sales"
+            },
+            "category": {
+                "name": "Computação e Tecnologia",
+                "slug": "computacao-e-tecnologia",
+                "group": "tecnicos",
+                "color": "mint",
+                "id": 18,
+                "books_count": 1
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2025,
+            "pages": 348,
+            "isbn": "9786599900009",
+            "isbn_formatted": "978-6599900009",
+            "synopsis": "Em “Programando Sem Medo”, Benedito Sales conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-03T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 8,
+            "title": "Os Meninos da Ladeira",
+            "author": {
+                "id": 1,
+                "name": "Iara Montenegro"
+            },
+            "category": {
+                "name": "Infantojuvenil",
+                "slug": "infantojuvenil",
+                "group": "literatura",
+                "color": "sun",
+                "id": 7,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2024,
+            "pages": 120,
+            "isbn": "9786599900008",
+            "isbn_formatted": "978-6599900008",
+            "synopsis": "Em “Os Meninos da Ladeira”, Iara Montenegro conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-02T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 7,
+            "title": "Pequeno Tratado das Coisas Perdidas",
+            "author": {
+                "id": 7,
+                "name": "Helena Dantas Vieira"
+            },
+            "category": {
+                "name": "Contos, Crônicas e Ensaios",
+                "slug": "contos-cronicas-e-ensaios",
+                "group": "literatura",
+                "color": "sun",
+                "id": 6,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2017,
+            "pages": 164,
+            "isbn": "9786599900007",
+            "isbn_formatted": "978-6599900007",
+            "synopsis": "Em “Pequeno Tratado das Coisas Perdidas”, Helena Dantas Vieira conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/7/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-01T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 6,
+            "title": "Mapas de Areia",
+            "author": {
+                "id": 6,
+                "name": "Otávio Rangel"
+            },
+            "category": {
+                "name": "Turismo e Viagem",
+                "slug": "turismo-e-viagem",
+                "group": "outros",
+                "color": "coral",
+                "id": 28,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2020,
+            "pages": 188,
+            "isbn": "9786599900006",
+            "isbn_formatted": "978-6599900006",
+            "synopsis": "Em “Mapas de Areia”, Otávio Rangel conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-06T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 5,
+            "title": "O Relojoeiro de Itaúnas",
+            "author": {
+                "id": 5,
+                "name": "Marina Castellani"
+            },
+            "category": {
+                "name": "Policial e Mistério",
+                "slug": "policial-e-misterio",
+                "group": "literatura",
+                "color": "grape",
+                "id": 8,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2022,
+            "pages": 276,
+            "isbn": "9786599900005",
+            "isbn_formatted": "978-6599900005",
+            "synopsis": "Em “O Relojoeiro de Itaúnas”, Marina Castellani conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-05T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 4,
+            "title": "Quintal de Sal",
+            "author": {
+                "id": 4,
+                "name": "Tomé Bezerra"
+            },
+            "category": {
+                "name": "Poesia",
+                "slug": "poesia",
+                "group": "literatura",
+                "color": "coral",
+                "id": 10,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2018,
+            "pages": 96,
+            "isbn": "9786599900004",
+            "isbn_formatted": "978-6599900004",
+            "synopsis": "Em “Quintal de Sal”, Tomé Bezerra conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/4/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-04T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 3,
+            "title": "A Cidade Debaixo do Rio",
+            "author": {
+                "id": 3,
+                "name": "Lúcia Araújo Prates"
+            },
+            "category": {
+                "name": "Ficção Fantástica",
+                "slug": "ficcao-fantastica",
+                "group": "literatura",
+                "color": "grape",
+                "id": 4,
+                "books_count": 2
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2023,
+            "pages": 404,
+            "isbn": "9786599900003",
+            "isbn_formatted": "978-6599900003",
+            "synopsis": "Em “A Cidade Debaixo do Rio”, Lúcia Araújo Prates conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-03T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 2,
+            "title": "Cartas para Ninguém",
+            "author": {
+                "id": 2,
+                "name": "Benedito Sales"
+            },
+            "category": {
+                "name": "Romance",
+                "slug": "romance",
+                "group": "literatura",
+                "color": "coral",
+                "id": 1,
+                "books_count": 4
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2019,
+            "pages": 228,
+            "isbn": "9786599900002",
+            "isbn_formatted": "978-6599900002",
+            "synopsis": "Em “Cartas para Ninguém”, Benedito Sales conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": false,
+            "download_url": null,
+            "google_volume_id": null,
+            "created_at": "2026-12-02T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 1,
+            "title": "O Inverno das Baleias",
+            "author": {
+                "id": 1,
+                "name": "Iara Montenegro"
+            },
+            "category": {
+                "name": "Ficção e Aventura",
+                "slug": "ficcao-e-aventura",
+                "group": "literatura",
+                "color": "mint",
+                "id": 3,
+                "books_count": 1
+            },
+            "publisher": "Editora Vento Sul",
+            "publication_year": 2021,
+            "pages": 312,
+            "isbn": "9786599900001",
+            "isbn_formatted": "978-6599900001",
+            "synopsis": "Em “O Inverno das Baleias”, Iara Montenegro conduz o leitor por personagens comuns diante de escolhas difíceis. Um livro fictício criado para demonstrar o acervo do Gerenciador de Livros.",
+            "cover_url": null,
+            "has_pdf": true,
+            "download_url": "/books/1/download",
+            "google_volume_id": null,
+            "created_at": "2026-12-01T10:00:00-03:00",
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        }
+    ],
+    "authors": [
+        {
+            "id": 1,
+            "name": "Iara Montenegro",
+            "bio": "Iara Montenegro vive em Vitória (ES) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Vitória",
+            "state": "ES",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 2,
+            "name": "Benedito Sales",
+            "bio": "Benedito Sales vive em Serra (ES) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Serra",
+            "state": "ES",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 3,
+            "name": "Lúcia Araújo Prates",
+            "bio": "Lúcia Araújo Prates vive em Salvador (BA) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Salvador",
+            "state": "BA",
+            "country": "Brasil",
+            "books_count": 2,
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 4,
+            "name": "Tomé Bezerra",
+            "bio": "Tomé Bezerra vive em Recife (PE) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Recife",
+            "state": "PE",
+            "country": "Brasil",
+            "books_count": 2,
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 5,
+            "name": "Marina Castellani",
+            "bio": "Marina Castellani vive em Curitiba (PR) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Curitiba",
+            "state": "PR",
+            "country": "Brasil",
+            "books_count": 2,
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 6,
+            "name": "Otávio Rangel",
+            "bio": "Otávio Rangel vive em Belo Horizonte (MG) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Belo Horizonte",
+            "state": "MG",
+            "country": "Brasil",
+            "books_count": 2,
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 7,
+            "name": "Helena Dantas Vieira",
+            "bio": "Helena Dantas Vieira vive em Natal (RN) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Natal",
+            "state": "RN",
+            "country": "Brasil",
+            "books_count": 2,
+            "can": {
+                "update": true,
+                "delete": true
+            }
+        },
+        {
+            "id": 8,
+            "name": "Caetano Brum",
+            "bio": "Caetano Brum vive em Porto Alegre (RS) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Porto Alegre",
+            "state": "RS",
+            "country": "Brasil",
+            "books_count": 2,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 9,
+            "name": "Rosa Itaperuna",
+            "bio": "Rosa Itaperuna vive em Niterói (RJ) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Niterói",
+            "state": "RJ",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 10,
+            "name": "Joaquim Feital",
+            "bio": "Joaquim Feital vive em São Paulo (SP) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "São Paulo",
+            "state": "SP",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 11,
+            "name": "Débora Nascente",
+            "bio": "Débora Nascente vive em Manaus (AM) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Manaus",
+            "state": "AM",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 12,
+            "name": "Raul Quintanilha",
+            "bio": "Raul Quintanilha vive em Goiânia (GO) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Goiânia",
+            "state": "GO",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 13,
+            "name": "Celina Moura Leal",
+            "bio": "Celina Moura Leal vive em Fortaleza (CE) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Fortaleza",
+            "state": "CE",
+            "country": "Brasil",
+            "books_count": 4,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 14,
+            "name": "Anselmo Viana",
+            "bio": "Anselmo Viana vive em Belém (PA) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Belém",
+            "state": "PA",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        },
+        {
+            "id": 15,
+            "name": "Yara Bittencourt",
+            "bio": "Yara Bittencourt vive em Florianópolis (SC) e escreve ficção e crônicas.",
+            "photo_url": null,
+            "cep": null,
+            "street": null,
+            "city": "Florianópolis",
+            "state": "SC",
+            "country": "Brasil",
+            "books_count": 3,
+            "can": {
+                "update": false,
+                "delete": false
+            }
+        }
+    ],
+    "categories": [
+        {
+            "name": "Romance",
+            "slug": "romance",
+            "group": "literatura",
+            "color": "coral",
+            "id": 1,
+            "books_count": 4
+        },
+        {
+            "name": "Biografias e Memórias",
+            "slug": "biografias-e-memorias",
+            "group": "literatura",
+            "color": "sun",
+            "id": 2,
+            "books_count": 1
+        },
+        {
+            "name": "Ficção e Aventura",
+            "slug": "ficcao-e-aventura",
+            "group": "literatura",
+            "color": "mint",
+            "id": 3,
+            "books_count": 1
+        },
+        {
+            "name": "Ficção Fantástica",
+            "slug": "ficcao-fantastica",
+            "group": "literatura",
+            "color": "grape",
+            "id": 4,
+            "books_count": 2
+        },
+        {
+            "name": "Ficção Científica",
+            "slug": "ficcao-cientifica",
+            "group": "literatura",
+            "color": "mint",
+            "id": 5,
+            "books_count": 1
+        },
+        {
+            "name": "Contos, Crônicas e Ensaios",
+            "slug": "contos-cronicas-e-ensaios",
+            "group": "literatura",
+            "color": "sun",
+            "id": 6,
+            "books_count": 2
+        },
+        {
+            "name": "Infantojuvenil",
+            "slug": "infantojuvenil",
+            "group": "literatura",
+            "color": "sun",
+            "id": 7,
+            "books_count": 2
+        },
+        {
+            "name": "Policial e Mistério",
+            "slug": "policial-e-misterio",
+            "group": "literatura",
+            "color": "grape",
+            "id": 8,
+            "books_count": 2
+        },
+        {
+            "name": "Humor",
+            "slug": "humor",
+            "group": "literatura",
+            "color": "coral",
+            "id": 9,
+            "books_count": 1
+        },
+        {
+            "name": "Poesia",
+            "slug": "poesia",
+            "group": "literatura",
+            "color": "coral",
+            "id": 10,
+            "books_count": 2
+        },
+        {
+            "name": "Suspense e Terror",
+            "slug": "suspense-e-terror",
+            "group": "literatura",
+            "color": "grape",
+            "id": 11,
+            "books_count": 2
+        },
+        {
+            "name": "Artes, Cinema e Música",
+            "slug": "artes-cinema-e-musica",
+            "group": "tecnicos",
+            "color": "coral",
+            "id": 12,
+            "books_count": 1
+        },
+        {
+            "name": "Administração e Negócios",
+            "slug": "administracao-e-negocios",
+            "group": "tecnicos",
+            "color": "mint",
+            "id": 13,
+            "books_count": 1
+        },
+        {
+            "name": "Direito",
+            "slug": "direito",
+            "group": "tecnicos",
+            "color": "grape",
+            "id": 14,
+            "books_count": 1
+        },
+        {
+            "name": "Política, Filosofia e Ciências Sociais",
+            "slug": "politica-filosofia-e-ciencias-sociais",
+            "group": "tecnicos",
+            "color": "sun",
+            "id": 15,
+            "books_count": 1
+        },
+        {
+            "name": "Didáticos",
+            "slug": "didaticos",
+            "group": "tecnicos",
+            "color": "mint",
+            "id": 16,
+            "books_count": 1
+        },
+        {
+            "name": "Concursos",
+            "slug": "concursos",
+            "group": "tecnicos",
+            "color": "grape",
+            "id": 17,
+            "books_count": 1
+        },
+        {
+            "name": "Computação e Tecnologia",
+            "slug": "computacao-e-tecnologia",
+            "group": "tecnicos",
+            "color": "mint",
+            "id": 18,
+            "books_count": 1
+        },
+        {
+            "name": "História",
+            "slug": "historia",
+            "group": "tecnicos",
+            "color": "sun",
+            "id": 19,
+            "books_count": 2
+        },
+        {
+            "name": "Gastronomia",
+            "slug": "gastronomia",
+            "group": "tecnicos",
+            "color": "coral",
+            "id": 20,
+            "books_count": 1
+        },
+        {
+            "name": "Linguística e Idiomas",
+            "slug": "linguistica-e-idiomas",
+            "group": "tecnicos",
+            "color": "grape",
+            "id": 21,
+            "books_count": 1
+        },
+        {
+            "name": "Psicologia",
+            "slug": "psicologia",
+            "group": "tecnicos",
+            "color": "coral",
+            "id": 22,
+            "books_count": 1
+        },
+        {
+            "name": "Ciências",
+            "slug": "ciencias",
+            "group": "tecnicos",
+            "color": "mint",
+            "id": 23,
+            "books_count": 2
+        },
+        {
+            "name": "Saúde e Medicina",
+            "slug": "saude-e-medicina",
+            "group": "tecnicos",
+            "color": "sun",
+            "id": 24,
+            "books_count": 1
+        },
+        {
+            "name": "Autoajuda",
+            "slug": "autoajuda",
+            "group": "outros",
+            "color": "sun",
+            "id": 25,
+            "books_count": 1
+        },
+        {
+            "name": "Esportes e Jogos",
+            "slug": "esportes-e-jogos",
+            "group": "outros",
+            "color": "mint",
+            "id": 26,
+            "books_count": 1
+        },
+        {
+            "name": "Religião e Espiritualidade",
+            "slug": "religiao-e-espiritualidade",
+            "group": "outros",
+            "color": "grape",
+            "id": 27,
+            "books_count": 1
+        },
+        {
+            "name": "Turismo e Viagem",
+            "slug": "turismo-e-viagem",
+            "group": "outros",
+            "color": "coral",
+            "id": 28,
+            "books_count": 2
+        },
+        {
+            "name": "Outros",
+            "slug": "outros",
+            "group": "outros",
+            "color": "grape",
+            "id": 29,
+            "books_count": 0
+        }
+    ],
+    "groups": {
+        "literatura": "Literatura e Ficção",
+        "tecnicos": "Técnicos e Acadêmicos",
+        "outros": "Outros"
+    }
+}

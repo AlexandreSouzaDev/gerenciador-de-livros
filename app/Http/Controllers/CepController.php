@@ -2,27 +2,27 @@
 
 namespace App\Http\Controllers;
 
-use App\Http\Services\BrasilAPIService; 
-use Illuminate\Http\Request;
-use App\Http\Controllers\Controller;
+use App\Exceptions\ExternalServiceUnavailable;
+use App\Services\BrasilApi\CepClient;
+use Illuminate\Http\JsonResponse;
 
 class CepController extends Controller
 {
-    private $brasilAPIService;
-
-    public function __construct(BrasilAPIService $brasilAPIService)
+    /**
+     * GET /cep/{cep} — endpoint mantido da versão original (BrasilAPI).
+     */
+    public function show(string $cep, CepClient $client): JsonResponse
     {
-        $this->brasilAPIService = $brasilAPIService;
-    }
-
-    public function index($cep)
-    {
-        $address = $this->brasilAPIService->getAddressByCep($cep);
-        
-        if (!$address) {
-            return response()->json(['error' => 'Invalid CEP or unable to fetch address'], 400);
+        try {
+            $address = $client->lookup($cep);
+        } catch (ExternalServiceUnavailable) {
+            return response()->json(['message' => 'Serviço de CEP indisponível.'], 503);
         }
 
-        return response()->json($address);
+        if ($address === null) {
+            return response()->json(['message' => 'CEP não encontrado.'], 404);
+        }
+
+        return response()->json($address->toArray());
     }
 }
